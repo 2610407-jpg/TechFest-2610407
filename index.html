@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techfest 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+  </div>
+
+  <div class="logo-row">
+    <img src="logo.webp" alt="TechFest logo" width="80" height="80">
+  </div>
+
+  <h1>Techfest Annual Festival 2026</h1>
+
+  <canvas id="banner" width="700" height="90"></canvas>
+
+  <div class="card">
+    <h2>About Techfest</h2>
+    <p>Techfest is the annual university level technology focused event.<br>
+       Main focus is to build up competitive skills to make you job ready.</p>
+  </div>
+
+  <div class="card">
+    <h2>Main competitions</h2>
+    <ul>
+      <li>Coding Contest</li>
+      <li>Robotics Contest</li>
+      <li>E Gaming Contest</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Schedule</h2>
+    <table>
+      <tr>
+        <th>Time</th>
+        <th>Event</th>
+      </tr>
+      <tr>
+        <td>10:00 AM</td>
+        <td>Opening ceremony</td>
+      </tr>
+      <tr>
+        <td>11:30 AM</td>
+        <td>Coding contest</td>
+      </tr>
+      <tr>
+        <td>2:00 PM</td>
+        <td>Robotics contest</td>
+      </tr>
+    </table>
+    <p>Venue: <span class="venue">Main Campus Auditorium</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Welcome to TechFest</h2>
+    <audio controls src="welcome.mp3"></audio>
+    <video width="320" controls poster="logo.webp">
+      <source src="demo.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+  </div>
+
+  <div id="footer">2026 CS Society AUMC</div>
+
+  <script>
+    var c = document.getElementById("banner").getContext("2d");
+    c.fillStyle = "#05a199";
+    c.fillRect(0, 0, 700, 90);
+    c.fillStyle = "white";
+    c.font = "bold 28px Arial";
+    c.fillText("TechFest 2026 - Register now!", 20, 55);
+  </script>
+</body>
+</html>

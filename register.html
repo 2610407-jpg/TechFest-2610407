@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+  </div>
+
+  <h1>Registration Form</h1>
+
+  <!-- the browser checks only help users, the server must check everything again and the site needs https -->
+  <form class="form-box" action="/submit" method="post" autocomplete="off">
+    <fieldset>
+      <legend>Your details</legend>
+
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" required minlength="3" >
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="pw">Password (min 8 characters)</label>
+      <input type="password" id="pw" name="pw" required minlength="8">
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" pattern="03[0-9]{2}-[0-9]{7}" >
+
+      <label for="age">Age (16-60)</label>
+      <input type="number" id="age" name="age" min="16" max="60">
+
+      <label for="visit">Date of visit</label>
+      <input type="date" id="visit" name="visit">
+
+      <label>Gender</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label class="choice" for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label class="choice" for="female">Female</label>
+
+      <label for="comp">Competition</label>
+      <select id="comp" name="comp">
+        <option>Coding Contest</option>
+        <option>Robotics Contest</option>
+        <option>E Gaming Contest</option>
+      </select>
+
+      <label>Workshops</label>
+      <input type="checkbox" id="w1" name="w1" value="web">
+      <label class="choice" for="w1">Web</label>
+      <input type="checkbox" id="w2" name="w2" value="ai">
+      <label class="choice" for="w2">AI</label>
+
+      <label for="msg">Comments</label>
+      <textarea id="msg" name="msg" rows="3"></textarea>
+    </fieldset>
+
+    <input type="submit" class="btn" value="Submit">
+    <input type="reset" class="btn" value="Reset">
+    <input type="submit" class="btn" value="Save draft" formnovalidate>
+  </form>
+
+  <div id="footer">2026 CS Society AUMC</div>
+</body>
+</html>
